@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="rectpackerold.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="OrganPipeForm.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EPPlus" Version="8.5.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="OrganPipeForm.cs" />
+  </ItemGroup>
+
+</Project>
